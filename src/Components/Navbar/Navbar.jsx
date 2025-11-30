@@ -60,9 +60,6 @@ const Navbar = () => {
       </Link>
       <ul>
         <Link to={`/`}><li>Home</li></Link>
-        <li>Features</li>
-        <li>Pricing</li>
-        <li>Blog</li>
       </ul>
       <div className="nav-right">
         <select onChange={currencyHandler}>
@@ -71,7 +68,6 @@ const Navbar = () => {
             <option value="inr">INR</option>
             <option value="ngn">NGN</option>
         </select>
-        <button>Sign up <img src={arrow_icon}/></button>
       </div>
     </div>
   )
